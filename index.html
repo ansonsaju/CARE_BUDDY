@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AI CARE+ | Assistive Technology</title>
+    <meta name="description" content="AI-powered assistive technology for elderly care.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Phosphor Icons for a modern look) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Global Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header / Navigation -->
+        <header class="app-header glass-panel">
+            <div class="logo">
+                <i class="ph-fill ph-heartbeat"></i>
+                <span>AI CARE+</span>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-btn active" data-target="dashboard" aria-label="Home">
+                    <i class="ph ph-house"></i>
+                </button>
+                <button class="nav-btn" data-target="companion" aria-label="Mental Health Companion">
+                    <i class="ph ph-chat-circle-text"></i>
+                </button>
+                <button class="nav-btn" data-target="walker" aria-label="Smart Walker">
+                    <i class="ph ph-footprints"></i>
+                </button>
+                <button class="nav-btn danger-btn" data-target="safety" aria-label="Emergency SOS">
+                    <i class="ph ph-warning-octagon"></i>
+                </button>
+            </nav>
+        </header>
+
+        <!-- Main Content Area -->
+        <main id="main-content" class="content-area">
+            <!-- Dynamic content will be loaded here -->
+            <section id="dashboard-view" class="view active">
+                <div class="hero-card glass-card">
+                    <h1>Welcome to <span class="gradient-text">AI CARE+</span></h1>
+                    <p>Your intelligent companion for safety, health, and independence.</p>
+                </div>
+
+                <div class="module-grid">
+                    <div class="module-card glass-card" onclick="app.navigateTo('companion')">
+                        <div class="icon-bubble blue">
+                            <i class="ph ph-smiley"></i>
+                        </div>
+                        <h3>Mental Health</h3>
+                        <p>Your friendly emotional support companion.</p>
+                    </div>
+
+                    <div class="module-card glass-card" onclick="app.navigateTo('walker')">
+                        <div class="icon-bubble green">
+                            <i class="ph ph-eye"></i>
+                        </div>
+                        <h3>Smart Walker</h3>
+                        <p>AI-powered obstacle detection & safety.</p>
+                    </div>
+
+                    <div class="module-card glass-card" onclick="app.navigateTo('safety')">
+                        <div class="icon-bubble red">
+                            <i class="ph ph-shield-warning"></i>
+                        </div>
+                        <h3>Emergency SOS</h3>
+                        <p>Instant alerts & fall detection.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Placeholders for other views -->
+            <section id="companion-view" class="view hidden"></section>
+            <section id="walker-view" class="view hidden"></section>
+            <section id="safety-view" class="view hidden"></section>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/companion.js"></script>
+    <script src="js/walker.js"></script>
+    <script src="js/safety.js"></script>
+</body>
+</html>
